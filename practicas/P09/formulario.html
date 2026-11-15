@@ -21,43 +21,89 @@
 
     <form action="http://localhost/hweb/practicas/p09/concurso.php"
           method="POST">
+    
+<fieldset>
+    <legend>Diseño personalizado del Tenis</legend>
 
-        <fieldset>
-            <legend>Información Personal</legend>
+    <fieldset>
+        <legend>Color (escoge uno)</legend>
 
-            <ul>
-                <li>
-                    <label for="name">Nombre:</label>
-                    <input type="text" id="name" name="name">
-                </li>
+        <ul>
+            <li>
+                <input type="radio" name="color"
+                       value="Rojo" id="rojo" checked>
+                <label for="rojo">Rojo</label>
+            </li>
 
-                <li>
-                    <label for="email">Dirección de E-mail:</label>
-                    <input type="email" id="email" name="email">
-                </li>
+            <li>
+                <input type="radio" name="color"
+                       value="Azul" id="azul">
+                <label for="azul">Azul</label>
+            </li>
 
-                <li>
-                    <label for="phone">Número Telefónico:</label>
-                    <input type="tel" id="phone" name="phone">
-                </li>
+            <li>
+                <input type="radio" name="color"
+                       value="Negro" id="negro">
+                <label for="negro">Negro</label>
+            </li>
 
-                <li>
-                    Mis tenis son tan feos porque...<br>
-                    <textarea name="story"
-                              rows="4"
-                              cols="60"
-                              maxlength="300"
-                              placeholder="No más de 300 caracteres de longitud"></textarea>
-                </li>
-            </ul>
-        </fieldset>
+            <li>
+                <input type="radio" name="color"
+                       value="Plateado" id="plateado">
+                <label for="plateado">Plateado</label>
+            </li>
+        </ul>
+    </fieldset>
 
-        <p>
-            <input type="submit" value="¡Chidos mis Tenis!">
-            <input type="reset" value="Limpiar">
-        </p>
+    <fieldset>
+        <legend>Características (escoge tantas como quieras)</legend>
 
-    </form>
+        <ul>
+            <li>
+                <input type="checkbox" name="features[]"
+                       value="Cordones brillantes" id="cordones">
+                <label for="cordones">Cordones brillantes</label>
+            </li>
+
+            <li>
+                <input type="checkbox" name="features[]"
+                       value="Logo metálico" id="logo" checked>
+                <label for="logo">Logo metálico</label>
+            </li>
+
+            <li>
+                <input type="checkbox" name="features[]"
+                       value="Suela luminosa" id="suela">
+                <label for="suela">Suela luminosa</label>
+            </li>
+
+            <li>
+                <input type="checkbox" name="features[]"
+                       value="WiFi integrado" id="wifi">
+                <label for="wifi">WiFi integrado</label>
+            </li>
+        </ul>
+    </fieldset>
+
+    <fieldset>
+        <legend>Talla</legend>
+
+        <p>Las medidas reflejan el estándar masculino:</p>
+
+        <select name="size" size="1">
+            <option value="3" selected>3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+            <option value="7">7</option>
+            <option value="8">8</option>
+            <option value="9">9</option>
+            <option value="10">10</option>
+            <option value="11">11</option>
+        </select>
+    </fieldset>
+
+</fieldset>
 
   </body>
 </html>
