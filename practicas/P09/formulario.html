@@ -11,42 +11,53 @@
   </head>
 
   <body>
+    <h1>Registro al Concurso "Chidos mis Tenis"</h1>
 
-    <h1>Registro al Concurso &ldquo;Chidos mis Tenis&rdquo;</h1>
+    <p>
+        ¿Quieres cambiar tus viejos tenis por un par personalizado
+        de Tenis Mike®? Justifica el por qué tus tenis se tienen
+        que ir y tú puedes ser uno de los diez afortunados ganadores.
+    </p>
 
-    <p>¿Quieres cambiar tus viejos tenis por un par personalizado de Tenis Mike&#174;?<br><br>Justifica el por qué tus tenis se <em>tienen que</em> ir y tú puedes ser uno de los diez afortunados ganadores.</p>
+    <form action="http://localhost/hweb/practicas/p09/concurso.php"
+          method="POST">
 
-    <p>Información del Participante</p>
+        <fieldset>
+            <legend>Información Personal</legend>
 
-    <ul>
-    <li>Nombre:</li>
-    <li>Dirección de E-mail:</li>
-    <li>Número Telefónico:</li>
-    <li>Mis tenis son tan feos porque...</li>
-    </ul>
+            <ul>
+                <li>
+                    <label for="name">Nombre:</label>
+                    <input type="text" id="name" name="name">
+                </li>
 
-    <h2>Diseña tus Mike personalizados:</h2>
+                <li>
+                    <label for="email">Dirección de E-mail:</label>
+                    <input type="email" id="email" name="email">
+                </li>
 
-    <p>Diseño personalizado del Tenis</p>
+                <li>
+                    <label for="phone">Número Telefónico:</label>
+                    <input type="tel" id="phone" name="phone">
+                </li>
 
-    <p>Color <em>(escoge uno)</em>:</p>
-      <ul>
-      <li>Rojo</li>
-      <li>Azul</li>
-      <li>Negro</li>
-      <li>Plateado</li>
-      </ul>
+                <li>
+                    Mis tenis son tan feos porque...<br>
+                    <textarea name="story"
+                              rows="4"
+                              cols="60"
+                              maxlength="300"
+                              placeholder="No más de 300 caracteres de longitud"></textarea>
+                </li>
+            </ul>
+        </fieldset>
 
-    <p>Características <em>(escoge tantas como quieras)</em>:</p>
-      <ul>
-      <li>Cordones brillantes</li>
-      <li>Logo metálico</li>
-      <li>Suela luminosa</li>
-      <li>WiFi integrado</li>
-      </ul>
+        <p>
+            <input type="submit" value="¡Chidos mis Tenis!">
+            <input type="reset" value="Limpiar">
+        </p>
 
-    <p>Talla</p>
-    <p>Las medidas reflejan el estándar masculino:</p>
+    </form>
 
   </body>
 </html>
