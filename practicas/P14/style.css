@@ -3,31 +3,31 @@ body {
     font-size: 100%;
 
     /* degradado de fondo en la parte superior de la página, de http://www.colorzilla.com/gradient-editor/ */
-    background: -moz-linear-gradient(top,  #ffa853 0%, #fdf9bd 2%);
-    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#ffa853),color-stop(2%,#fdf9bd));
-    background: -webkit-linear-gradient(top,  #ffa853 0%,#fdf9bd 2%);
-    background: -o-linear-gradient(top,  #ffa853 0%,#fdf9bd 2%);
-    background: -ms-linear-gradient(top,  #ffa853 0%,#fdf9bd 2%);
-    background: linear-gradient(top,  #ffa853 0%,#fdf9bd 2%);
-    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#ffa853', endColorstr='#fdf9bd',GradientType=0 );
+    background: -moz-linear-gradient(top,  #1D356D 0%, #86396E 2%);
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(0%,#1D356D),color-stop(2%,#86396E));
+    background: -webkit-linear-gradient(top,  #1D356D 0%,#86396E 2%);
+    background: -o-linear-gradient(top,  #1D356D 0%,#86396E 2%);
+    background: -ms-linear-gradient(top,  #1D356D 0%,#86396E 2%);
+    background: linear-gradient(top,  #1D356D 0%,#86396E 2%);
+    filter: progid:DXImageTransform.Microsoft.gradient( startColorstr='#1D356D', endColorstr='#86396E',GradientType=0 );
     background-repeat: repeat-x;
-    background-color: #fdf9bd; /* Navegadores antiguos */
+    background-color: #86396E; /* Navegadores antiguos */
     margin: 0;
 }
 
 
 /* estilos de enlace */
 a:link {
-    color: #C00;
+    color: #C23E73;
 }
 a:visited {
-    color: #921A66;
+    color: #52366F;
 }
 a:focus {
-    color: #921A66;
+    color: #52366F;
 }
 a:hover {
-    color: #921A66;
+    color: #52366F;
 }
 a:active {
     color:#F00;
@@ -61,10 +61,10 @@ a:active {
     text-transform: uppercase;
 }
 #nav ul a:link {
-    color: #fff;
+    color: #15701b;
 }
 #nav ul a:visited {
-    color: #fff;
+    color: #15701b;
 }
 #nav ul a:focus {
     color:#FC6
