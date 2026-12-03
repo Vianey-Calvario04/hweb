@@ -79,6 +79,7 @@ a:active {
 #products {
     background-color: #FFF;
     line-height: 1.5em;
+    padding: 1em;
 }
 #products h2 {
     font-size: 1.2em;
@@ -99,6 +100,8 @@ a:active {
     font-size: .875em;
     line-height: 1.5;
     color: #633;
+    padding: 1em;
+    padding-left: 55px;
 }
 
 #testimonials h2 {
