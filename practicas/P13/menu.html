@@ -6,30 +6,39 @@
   <link href='https://fonts.googleapis.com/css?family=Marko+One' rel='stylesheet' type='text/css'>
   <style>
   body {
-    font-family: Georgia, serif;
-    font-size: 100%;
-    line-height: 175%;
-    margin: 0 15% 0;
-    background-color: hsl(180, 60%, 83%);
-    background-image: url(./images/bullseye.png);
-    background-position: center top;
-    /* background-image: url(./images/bullseye.png);
-    background-position: center 200px; */
-    background-image: url(./images/blackgoose.png);
-    background-repeat: no-repeat;
-    background-position: center 100px;
-    background-attachment: fixed;
-  }
+  font-family: Georgia, serif;
+  font-size: 100%;
+  line-height: 175%;
+  margin: 0 15% 0;
 
+  /* --- Pruebas anteriores (ejercicios 1 a 4) ---
+  background-color: hsl(180, 60%, 83%);
+  background-image: url(./images/bullseye.png);
+  background-position: center 200px;
+  background-image: url(./images/blackgoose.png);
+  background-repeat: no-repeat;
+  background-position: center 100px;
+  background-attachment: fixed;
+  */
+
+  /* --- Ejercicio 5: propiedad de atajo --- */
+  background: hsl(180, 60%, 83%) url(./images/blackgoose.png) no-repeat center 100px fixed;
+  }
   #header {
-    margin-top: 0;
-    padding: 3em 1em 2em 1em;
-    text-align: center;
-    background-color: rgba(255, 255, 255, 0.5);
-    background-image: url(./images/purpledot.png);
-    background-repeat: repeat-x;
-    background-position: center top;
-    background-attachment: fixed;
+  margin-top: 0;
+  padding: 3em 1em 2em 1em;
+  text-align: center;
+  /* background-attachment: fixed;  prueba paso 13 */
+  /* --- Pruebas anteriores (ejercicios 2 a 4) ---
+  background-color: rgba(255, 255, 255, 0.5);
+  background-image: url(./images/purpledot.png);
+  background-repeat: repeat-x;
+  background-position: center top;
+  background-attachment: fixed;
+  */
+  background: rgba(255, 255, 255, 0.5) url(./images/purpledot.png) repeat-x center top fixed;
+  /* --- Ejercicio 5: propiedad de atajo --- */
+  background: rgba(255, 255, 255, 0.5) url(./images/purpledot.png) repeat-x center top;
   }
     a {
       text-decoration: none;
