@@ -80,6 +80,7 @@ a:active {
     background-color: #FFF;
     line-height: 1.5em;
     padding: 1em;
+    border: 3px double #FFBC53;
 }
 #products h2 {
     font-size: 1.2em;
@@ -91,8 +92,15 @@ a:active {
     font-size: 1em;
     text-transform: uppercase;
     color: #F26521;
+    border-top: 1px solid #F26521;
+    border-left: 3px solid #F26521;
+    padding-left: 1em;
 }
-
+    a {
+    text-decoration: none;
+    border-bottom: 1px dotted;
+    padding-bottom: 0.1em;
+}
 /* estilos para el cuadro de testimonios */
 
 #testimonials {
