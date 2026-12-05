@@ -22,13 +22,22 @@ function validarEmail() {
   return '';
 }
 
+// ===== Inciso c: Número telefónico =====
+function validarTelefono() {
+  let valor = document.getElementById('phone').value.trim();
+  if (valor === '') return 'El teléfono no puede estar vacío.';
+  if (!/^\d{10}$/.test(valor)) return 'El teléfono debe tener exactamente 10 dígitos numéricos.';
+  return '';
+}
+
 form.addEventListener('submit', function (event) {
   event.preventDefault();   // detiene el envío para validar primero
 
   let errores = [];
 
-  agregar(errores, validarNombre());   // inciso a
-  agregar(errores, validarEmail());    // inciso b
+  agregar(errores, validarNombre());     // inciso a
+  agregar(errores, validarEmail());      // inciso b
+  agregar(errores, validarTelefono());   // inciso c
 
   if (errores.length > 0) {
     divErrores.innerHTML = '<p>Corrige lo siguiente:</p><ul><li>' +
