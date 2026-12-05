@@ -34,7 +34,7 @@ function validarTelefono() {
 function validarHistoria() {
   let valor = document.getElementById('story').value;
   if (valor.length > 250) return 'La historia admite máximo 250 caracteres (llevas ' + valor.length + ').';
-  return '';   // vacío es válido porque el campo es opcional
+  return '';
 }
 
 // ===== Inciso e: Color =====
@@ -55,6 +55,7 @@ function validarTalla() {
   return valor === '' ? 'Selecciona una talla.' : '';
 }
 
+// ===== Envío del formulario =====
 form.addEventListener('submit', function (event) {
   event.preventDefault();   // detiene el envío para validar primero
 
@@ -75,4 +76,29 @@ form.addEventListener('submit', function (event) {
     divErrores.innerHTML = '';
     form.submit();
   }
+});
+
+// ===== Ejercicio 4: eventos blur y focus =====
+function mostrarEn(idDiv, mensaje) {
+  document.getElementById(idDiv).innerHTML = mensaje ? '<span>' + mensaje + '</span>' : '';
+}
+
+const camposEnVivo = [
+  { id: 'name',  validar: validarNombre,   div: 'error-name' },
+  { id: 'email', validar: validarEmail,    div: 'error-email' },
+  { id: 'phone', validar: validarTelefono, div: 'error-phone' },
+  { id: 'story', validar: validarHistoria, div: 'error-story' },
+  { id: 'size',  validar: validarTalla,    div: 'error-size' }
+];
+
+camposEnVivo.forEach(function (campo) {
+  let input = document.getElementById(campo.id);
+  input.addEventListener('blur',  function () { mostrarEn(campo.div, campo.validar()); }); // al salir del campo
+  input.addEventListener('focus', function () { mostrarEn(campo.div, ''); });              // al entrar al campo
+});
+
+// Al pulsar "Limpiar" se borran todos los mensajes
+form.addEventListener('reset', function () {
+  document.querySelectorAll('.error').forEach(function (d) { d.innerHTML = ''; });
+  divErrores.innerHTML = '';
 });
