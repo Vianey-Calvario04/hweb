@@ -37,6 +37,12 @@ function validarHistoria() {
   return '';   // vacío es válido porque el campo es opcional
 }
 
+// ===== Inciso e: Color =====
+function validarColor() {
+  let elegido = document.querySelector('input[name="color"]:checked');
+  return elegido ? '' : 'Debes seleccionar un color.';
+}
+
 form.addEventListener('submit', function (event) {
   event.preventDefault();   // detiene el envío para validar primero
 
@@ -46,6 +52,7 @@ form.addEventListener('submit', function (event) {
   agregar(errores, validarEmail());      // inciso b
   agregar(errores, validarTelefono());   // inciso c
   agregar(errores, validarHistoria());   // inciso d
+  agregar(errores, validarColor());      // inciso e
 
   if (errores.length > 0) {
     divErrores.innerHTML = '<p>Corrige lo siguiente:</p><ul><li>' +
