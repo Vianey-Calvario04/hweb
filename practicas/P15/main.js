@@ -43,16 +43,23 @@ function validarColor() {
   return elegido ? '' : 'Debes seleccionar un color.';
 }
 
+// ===== Inciso f: Características =====
+function validarCaracteristicas() {
+  let marcadas = document.querySelectorAll('input[name="features[]"]:checked');
+  return marcadas.length > 0 ? '' : 'Selecciona al menos una característica.';
+}
+
 form.addEventListener('submit', function (event) {
   event.preventDefault();   // detiene el envío para validar primero
 
   let errores = [];
 
-  agregar(errores, validarNombre());     // inciso a
-  agregar(errores, validarEmail());      // inciso b
-  agregar(errores, validarTelefono());   // inciso c
-  agregar(errores, validarHistoria());   // inciso d
-  agregar(errores, validarColor());      // inciso e
+  agregar(errores, validarNombre());           // inciso a
+  agregar(errores, validarEmail());            // inciso b
+  agregar(errores, validarTelefono());         // inciso c
+  agregar(errores, validarHistoria());         // inciso d
+  agregar(errores, validarColor());            // inciso e
+  agregar(errores, validarCaracteristicas());  // inciso f
 
   if (errores.length > 0) {
     divErrores.innerHTML = '<p>Corrige lo siguiente:</p><ul><li>' +
