@@ -1,5 +1,3 @@
-console.log('validacion.js cargado');   // bórralo cuando funcione
-
 const form = document.getElementById('formulario');
 const divErrores = document.getElementById('errores');
 
@@ -7,6 +5,7 @@ function agregar(lista, mensaje) {
   if (mensaje) lista.push(mensaje);
 }
 
+// ===== Inciso a: Nombre =====
 function validarNombre() {
   let valor = document.getElementById('name').value.trim();
   if (valor === '') return 'El nombre no puede estar vacío.';
@@ -14,13 +13,22 @@ function validarNombre() {
   return '';
 }
 
+// ===== Inciso b: E-mail =====
+function validarEmail() {
+  let valor = document.getElementById('email').value.trim();
+  if (valor === '') return 'El e-mail no puede estar vacío.';
+  if (valor.length > 50) return 'El e-mail admite máximo 50 caracteres.';
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(valor)) return 'El e-mail no tiene un formato válido.';
+  return '';
+}
+
 form.addEventListener('submit', function (event) {
-  event.preventDefault();               // detiene el envío para validar primero
-  console.log('submit interceptado');   // bórralo cuando funcione
+  event.preventDefault();   // detiene el envío para validar primero
 
   let errores = [];
 
-  agregar(errores, validarNombre());
+  agregar(errores, validarNombre());   // inciso a
+  agregar(errores, validarEmail());    // inciso b
 
   if (errores.length > 0) {
     divErrores.innerHTML = '<p>Corrige lo siguiente:</p><ul><li>' +
