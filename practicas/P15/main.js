@@ -30,6 +30,13 @@ function validarTelefono() {
   return '';
 }
 
+// ===== Inciso d: Mis tenis son tan feos porque... (opcional) =====
+function validarHistoria() {
+  let valor = document.getElementById('story').value;
+  if (valor.length > 250) return 'La historia admite máximo 250 caracteres (llevas ' + valor.length + ').';
+  return '';   // vacío es válido porque el campo es opcional
+}
+
 form.addEventListener('submit', function (event) {
   event.preventDefault();   // detiene el envío para validar primero
 
@@ -38,6 +45,7 @@ form.addEventListener('submit', function (event) {
   agregar(errores, validarNombre());     // inciso a
   agregar(errores, validarEmail());      // inciso b
   agregar(errores, validarTelefono());   // inciso c
+  agregar(errores, validarHistoria());   // inciso d
 
   if (errores.length > 0) {
     divErrores.innerHTML = '<p>Corrige lo siguiente:</p><ul><li>' +
