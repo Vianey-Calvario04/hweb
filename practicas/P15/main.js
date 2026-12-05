@@ -49,6 +49,12 @@ function validarCaracteristicas() {
   return marcadas.length > 0 ? '' : 'Selecciona al menos una característica.';
 }
 
+// ===== Inciso g: Talla =====
+function validarTalla() {
+  let valor = document.getElementById('size').value;
+  return valor === '' ? 'Selecciona una talla.' : '';
+}
+
 form.addEventListener('submit', function (event) {
   event.preventDefault();   // detiene el envío para validar primero
 
@@ -60,6 +66,7 @@ form.addEventListener('submit', function (event) {
   agregar(errores, validarHistoria());         // inciso d
   agregar(errores, validarColor());            // inciso e
   agregar(errores, validarCaracteristicas());  // inciso f
+  agregar(errores, validarTalla());            // inciso g
 
   if (errores.length > 0) {
     divErrores.innerHTML = '<p>Corrige lo siguiente:</p><ul><li>' +
